@@ -1,0 +1,3 @@
+# Copia este archivo como db.properties y pon tus credenciales de MySQL.
+spring.datasource.username=root
+spring.datasource.password=cambia_esto
