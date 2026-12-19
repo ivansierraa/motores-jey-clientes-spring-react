@@ -1,0 +1,27 @@
+/* Variables de diseño tomadas de la EV03 (colores del prototipo de Figma). */
+:root {
+  --color-fondo: #0F3C59;
+  --color-fondo-claro: #164B6E;
+  --color-acento: #F36B05;
+  --color-texto: #FFFFFF;
+  --color-texto-acento: #FF8A2B;
+  --color-texto-sobre-acento: #0A2638;
+  --color-placeholder: #4A1E00;
+  --color-error: #FFA3A3;
+  --color-exito: #9BE7B0;
+
+  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --texto-pequeno: 14px;
+  --texto-normal: 16px;
+  --texto-grande: 20px;
+  --texto-titulo: 28px;
+
+  --espacio-xs: 4px;
+  --espacio-s: 8px;
+  --espacio-m: 16px;
+  --espacio-l: 24px;
+  --espacio-xl: 32px;
+
+  --radio: 8px;
+  --borde-delgado: 1px solid var(--color-acento);
+}
